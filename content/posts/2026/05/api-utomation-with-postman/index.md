@@ -35,7 +35,7 @@ In the world of QA testing, API automation testing is a crucial component. As ap
 
 Fortunately, API automation testing is here to help. In this post, I will discuss one way to achieve this: using Postman. We just need to gather the API endpoints. For mobile apps, these can usually be found in the system/network logs or by asking the Backend Developers. Once collected, we can start creating requests and running tests.
 
-In this guide, I have set up 3 sample endpoints that already created at my own domain [https://api.belajarkode.id/sample-api-automation](https://api.belajarkode.id/sample-api-automation). Let's check the endpoints below:
+In this guide, I have set up 3 sample endpoints that already created at my own domain [https://my-services-obqv.onrender.com/sample-api-automation](https://api.belajarkode.id/sample-api-automation). Let's check the endpoints below:
 
 1. Register
 2. Verify OTP
